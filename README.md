@@ -1,4 +1,4 @@
-# TAMS‑Phase: Tool‑Aware Multi‑Stage Temporal Network for Surgical Phase Recognition
+# TAMS-Phase: Enhanced Tool-Aware Temporal Modeling for Surgical Phase Recognition
 
 ## Requirements
 ```bash
